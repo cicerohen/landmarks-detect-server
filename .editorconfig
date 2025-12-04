@@ -1,0 +1,12 @@
+# top-most file, stops searching
+root = true
+
+[*] # Settings for all files
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.py] # Settings for Python files
+indent_style = space
+indent_size = 2
